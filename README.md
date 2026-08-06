@@ -7,15 +7,13 @@
 
 <p align="left"> <a href="https://twitter.com/code_red_one" target="blank"><img src="https://img.shields.io/twitter/follow/code_red_one?logo=twitter&style=for-the-badge" alt="code_red_one" /></a> </p>
 
-- 🌱 I’m currently learning **Backend Development**
+- 🌱 I’m currently learning **Cloud Engineering**
 
-- 👨‍💻 All of my projects are available at [https://portfolio-2-00-six.vercel.app/](https://portfolio-2-00-six.vercel.app/)
-
-- 💬 Ask me about **react, vue, angular**
+- 👨‍💻 All of my projects are available at [Ambali Ridwan Portfolio](https://ambali-ridwan.vercel.app/)
 
 - 📫 How to reach me **ambaliridwanaro@gmail.com**
 
-- 📄 Know about my experiences [https://portfolio-2-00-six.vercel.app/Resume.pdf](https://portfolio-2-00-six.vercel.app/Resume.pdf)
+- 📄 Know about my experiences [Ambali Ridwan Resume](https://ambali-ridwan.vercel.app/Ridwan_Ambali_Resume.pdf)
 
 - ⚡ Fun fact **I play chess**
 
